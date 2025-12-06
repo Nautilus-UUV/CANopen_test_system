@@ -1,0 +1,8 @@
+## Test system for CANopen communication system
+### Materials needed to run: 
+ - 1 Breadboard
+ - 2 CAN transceivers
+ - >= Nucleo boards
+ - Jumper cables
+ - 2 resistors 120 OHM
+ 
